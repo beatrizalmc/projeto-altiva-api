@@ -1,0 +1,106 @@
+{
+  "Barraca para 2 pessoas": [
+    "A barraca acomoda duas pessoas em uma viagem curta. A entrada ampla facilita a organização dos colchões e das mochilas. Para aproveitar melhor o espaço, monte-a em terreno plano e deixe a passagem livre.",
+    [
+      "Lívia Martins",
+      5,
+      "Montei com minha irmã antes de escurecer. Deu para dormir lado a lado sem apertar."
+    ],
+    [
+      "Caio Nunes",
+      4,
+      "Para duas pessoas funcionou bem. Com as mochilas grandes, sobrou pouco espaço nos pés."
+    ]
+  ],
+  "Barraca para 4 pessoas": [
+    "Uma barraca para dividir o acampamento com a família ou os amigos. O espaço na entrada ajuda a separar calçados e bolsas da área de dormir. Escolha um local com folga ao redor para esticar as cordas.",
+    [
+      "Marina Alves",
+      5,
+      "Fomos em dois adultos e duas crianças. Gostei de poder deixar os calçados na entrada."
+    ],
+    [
+      "Diego Rocha",
+      4,
+      "Com quatro pessoas, vale combinar quem leva cada coisa para evitar bagagem demais."
+    ]
+  ],
+  "Colchão inflável": [
+    "O colchão cria uma camada de ar entre o corpo e o piso da barraca. Ajuste a firmeza ao encher e esvazie para transportar. Antes de montar, retire pedras e galhos do chão e confira se a bomba é compatível com a válvula.",
+    [
+      "Renata Lima",
+      5,
+      "Dormi melhor do que com o isolante que costumo levar. Foi fácil guardar na volta."
+    ],
+    [
+      "André Melo",
+      4,
+      "Achei mais confortável deixando um pouco menos de ar. Levei uma bomba de pé."
+    ]
+  ],
+  "Bota de trilha": [
+    "O cano alto envolve o tornozelo e o solado tem relevos para caminhadas em trilhas. Experimente o par com as meias que pretende usar e confira se os dedos têm espaço nas descidas.",
+    [
+      "Joana Reis",
+      5,
+      "Usei em uma caminhada de manhã inteira. O ajuste no tornozelo ficou ótimo."
+    ],
+    [
+      "Bruno Silva",
+      4,
+      "Com meia grossa precisei de um número maior. Ainda bem que experimentei antes."
+    ]
+  ],
+  "Lanterna": [
+    "Lanterna de mão para iluminar o caminho entre a barraca e as áreas comuns ou procurar objetos à noite. Cabe em um bolso lateral da mochila. Confira a carga antes de sair e leve uma fonte de luz extra para percursos longos.",
+    [
+      "Lucas Ribeiro",
+      5,
+      "Encontrei as estacas que tinham caído na grama depois do pôr do sol."
+    ],
+    [
+      "Ana Sousa",
+      4,
+      "Boa para circular pelo camping. Para cozinhar, senti falta de ter as duas mãos livres."
+    ]
+  ],
+  "Kit de cozinha camping": [
+    "Utensílios para preparar e servir refeições no acampamento. As peças se encaixam para ocupar menos espaço na mochila. Confira os itens na retirada e deixe tudo esfriar e secar antes de guardar.",
+    [
+      "Camila Prado",
+      5,
+      "Consegui preparar o macarrão e servir o jantar sem levar louça de casa."
+    ],
+    [
+      "Vitor Ramos",
+      5,
+      "Gostei de como as peças se encaixam. Coube tudo no fundo da mochila."
+    ]
+  ],
+  "Garrafa térmica": [
+    "Garrafa de inox com tampa e alça para transportar bebidas durante caminhadas e passeios. Para conservar melhor a temperatura, mantenha a tampa fechada entre os usos. Lave e deixe secar aberta após a viagem.",
+    [
+      "Paula Dias",
+      5,
+      "Enchi com água gelada antes de sair e ela ainda estava fresca na hora do almoço."
+    ],
+    [
+      "Igor Torres",
+      4,
+      "A alça ajudou bastante nas paradas. O corpo ficou justo no bolso da mochila."
+    ]
+  ],
+  "Cadeiras dobráveis": [
+    "Par de cadeiras dobráveis com encosto para refeições e pausas no acampamento. Abra completamente a estrutura sobre uma superfície firme e plana. Quando fechadas, as cadeiras ocupam menos espaço no porta-malas.",
+    [
+      "Sofia Castro",
+      5,
+      "Levamos o par para um fim de semana na represa. Abrir e guardar foi bem rápido."
+    ],
+    [
+      "Pedro Luz",
+      4,
+      "Confortáveis para sentar depois da trilha. Preferi deixar as duas perto do carro."
+    ]
+  ]
+}

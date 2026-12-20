@@ -27,7 +27,7 @@
         <div>
           <small></small>
           <h1></h1>
-          <p id="descricao"></p>
+          <a href="#avaliacoes" id="nota"></a>
           <p id="estoque"></p>
           <h2></h2>
           <label
@@ -39,8 +39,32 @@
           /></label>
           <p id="minimo"></p>
           <strong role="status"></strong>
-          <p>Simulação sem reserva.</p>
+          <div class="acoes">
+            <button type="button" disabled>Comprar</button>
+            <button type="button" disabled>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                width="19"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M1 3h3l3 13h12l3-10H5" />
+                <circle cx="9" cy="20" r="1" />
+                <circle cx="18" cy="20" r="1" /></svg
+              >Adicionar ao carrinho
+            </button>
+          </div>
+          <p>Modo de demonstração. Compra e carrinho indisponíveis.</p>
         </div>
+      </section>
+      <section hidden id="informacoes" class="box">
+        <h2>Descrição do produto</h2>
+        <p id="descricao"></p>
+        <h2 id="avaliacoes">Avaliações</h2>
+        <p id="aviso"></p>
+        <div id="comentarios"></div>
       </section>
     </main>
     <footer>Altiva &nbsp; / &nbsp; Aluguel de equipamentos de aventura</footer>

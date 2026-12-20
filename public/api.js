@@ -3,9 +3,7 @@ export const url = "/api/equipamentos";
 export const moeda = (n) =>
   n.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
 export const foto = (i) =>
-  i
-    ? "/images/produto" + i + ([4, 7, 8].includes(i) ? ".webp" : ".jpg")
-    : "/images/logo.svg";
+  i ? "/images/produto" + i + ".jpg" : "/images/logo.svg";
 export const dias = (n) => n + (n === 1 ? " dia" : " dias");
 export function retirada(e) {
   if (!e.unidadesDisponiveis) return "Sem estoque";

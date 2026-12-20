@@ -68,3 +68,10 @@ test("Ciclo de vida do equipamento", async () => {
   await request("DELETE", path, 204, undefined, token);
   await request("GET", path, 404);
 });
+test("Detalhes dos oito produtos de demonstração", async () => {
+  for (let id = 1; id <= 8; id++) {
+    const item = await request("GET", url + "/" + id, 200);
+    assert.ok(item.complemento.length > 0);
+    assert.equal(item.avaliacoes.length, 2);
+  }
+});

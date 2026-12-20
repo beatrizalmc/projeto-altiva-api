@@ -348,3 +348,72 @@ footer {
     font-size: 27px;
   }
 }
+.acoes,
+#comentarios {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+.acoes button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex: 1 0 auto;
+  cursor: default;
+  opacity: 1;
+  filter: none;
+  min-height: 48px;
+}
+.acoes button + button {
+  color: var(--verde);
+  border: 1px solid;
+  background: white;
+}
+#nota {
+  color: #86500b;
+  font-weight: bold;
+}
+#informacoes h2 {
+  font-size: 25px;
+  margin: 0 0 12px;
+}
+#descricao,
+#comentarios p {
+  font-size: 16px;
+  line-height: 1.65;
+  margin: 0;
+  max-width: 86ch;
+}
+#avaliacoes {
+  border-top: 1px solid #dee5df;
+  padding-top: 28px;
+  margin-top: 28px !important;
+}
+#comentarios article {
+  flex: 1 1 300px;
+  background: var(--areia);
+  padding: 22px;
+  border-radius: 14px;
+}
+#comentarios span {
+  display: block;
+  color: #995407;
+  letter-spacing: 2px;
+  margin: 6px 0;
+}
+.card img,
+.detalhe img {
+  mix-blend-mode: multiply;
+  background-color: white;
+  border-radius: 14px;
+}
+.detalhe > div {
+  min-width: 0;
+}
+@media (max-width: 520px) {
+  .acoes button {
+    width: 100%;
+  }
+}

@@ -71,3 +71,9 @@ Siga uma edição desde public/cadastro.js até public/api.js. O Express direcio
 ## Antes de publicar
 
 Esta versão é voltada à demonstração local. Valide a integração em MySQL, confira a licença das fotos originais e configure HTTPS, NODE_ENV=production, DB_DRIVER, um JWT_SECRET aleatório de pelo menos 32 caracteres e ADMIN_ID verificado. Não envie .env ou o banco ao GitHub. Para uso público, implemente limitação de tentativas de login e revogação de tokens. Para um catálogo grande, mova busca, filtros e paginação para a API.
+
+## Detalhes e avaliações
+
+O GET /api/equipamentos/:id também fornece complemento e avaliacoes. A descrição cadastrada no banco aparece junto ao complemento. Os dois comentários fictícios de cada equipamento e o texto complementar ficam em src/detalhes.json, associados ao nome do produto. Ao renomear um produto, atualize também a chave nesse arquivo e reinicie o servidor. Novos produtos sem esse conteúdo mostram apenas a descrição cadastrada e um aviso de ausência de avaliações.
+
+Comprar e Adicionar ao carrinho são botões visuais desativados. Consulte FOTOS.md para as origens das fotos do catálogo.

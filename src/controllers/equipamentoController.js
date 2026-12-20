@@ -1,3 +1,4 @@
+const detalhes = new Map(Object.entries(require("../detalhes.json")));
 const equipamentoModel = require("../models/equipamentoModel");
 
 // GET /api/equipamentos - lista todos os equipamentos
@@ -25,7 +26,17 @@ function buscar(req, res) {
       return res.status(404).json({ erro: "Equipamento não encontrado" });
     }
 
-    res.json(equipamento);
+    const [complemento = "", ...comentarios] =
+      detalhes.get(equipamento.nome) || [];
+    res.json({
+      ...equipamento,
+      complemento,
+      avaliacoes: comentarios.map(([autor, nota, texto]) => ({
+        autor,
+        nota,
+        texto,
+      })),
+    });
   });
 }
 

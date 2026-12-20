@@ -1,0 +1,12 @@
+# Fotos dos equipamentos
+
+Referências de terceiros para demonstração. Verifique as permissões de uso antes de publicar.
+
+- Barraca para 2 pessoas · [Página de origem](https://www.decathlon.com.br/barraca-de-camping-2-seconds-para-2-pessoas-fresh-black-8553541-quechua/p) · [Foto](https://decathlonpro.vtexassets.com/arquivos/ids/2544871/2-seconds-easy-fresh-black-2p-no-size1.jpg?v=637250636235230000)
+- Barraca para 4 pessoas · [Página de origem](https://www.decathlon.fr/p/tente-de-camping-4-places-2-chambres-arpenaz-4-2/_/R-p-311103) · [Foto](https://contents.mediadecathlon.com/p2583542/k%242d90e263dca27821d7b3b8c5c1eb780f/picture.jpg)
+- Colchão inflável · [Página de origem](https://www.decathlon.es/es/p/colchon-inflable-de-camping-para-1-persona-190-x-70-cm-air-basic/310045/c30m8917633) · [Foto](https://contents.mediadecathlon.com/p3059566/k%24f5a6f7d7f4470792e7d36a4d401b6445/picture.jpg?f=1920x0&format=auto)
+- Bota de trilha · [Página de origem](https://www.decathlon.at/p/330860-397626-trekkingschuhe-herren-leder-hoch-wasserdicht-wandern-mt500.html) · [Foto](https://contents.mediadecathlon.com/p2020036/k%247c454141b08c25395aff2145499c3a7f/trekkingschuhe-trek-500-alltrail-hoch-lederwasserdicht-herren.jpg)
+- Lanterna · [Página de origem](https://www.decathlon.com.br/lanterna-autonoma-de-camping-dynamo-500-v2-75-lumens-8665147-forclaz/p) · [Foto](https://decathlonpro.vtexassets.com/arquivos/ids/168539579/packshot-codigo-modelo-8665147.jpg?v=638864564826030000)
+- Kit de cozinha camping · [Página de origem](https://www.decathlon.co.kr/p/%EC%BA%A0%ED%95%91-%EC%8A%A4%ED%85%8C%EC%9D%B8%EB%A6%AC%EC%8A%A4-%EC%BD%94%ED%8E%A0-%EC%8B%9D%EA%B8%B0-%EC%84%B8%ED%8A%B8-4%EC%9D%B8-mh100-quechua-8524877.html) · [Foto](https://contents.mediadecathlon.com/p2579674/k%24d4fefd5559df0dcf5096271c33146b57/%EC%BA%A0%ED%95%91-%EC%8A%A4%ED%85%8C%EC%9D%B8%EB%A6%AC%EC%8A%A4-%EC%BD%94%ED%8E%A0-%EC%8B%9D%EA%B8%B0-%EC%84%B8%ED%8A%B8-4%EC%9D%B8-mh100-quechua-8524877.jpg?f=1920x0&format=auto)
+- Garrafa térmica · [Página de origem](https://www.decathlon.com.br/garrafa-de-trilha-isotermica-mh500-800ml-bege-8612388-quechua/p) · [Foto](https://decathlonpro.vtexassets.com/arquivos/ids/173810553/garrafa-termica-900-para-trilha-de-inox-800-ml-quechua.jpg?v=639047865577000000)
+- Cadeiras dobráveis · [Página de origem](https://www.decathlon.pt/p/cadeira-baixa-de-campismo-dobravel-e-compacta-100/312927/c284m8927534) · [Foto](https://contents.mediadecathlon.com/p2579550/k%24172247be907cc908e56db03af4c55a0f/1920x0/1250pt1238/2500xcr2000/default.jpg?format=auto)
