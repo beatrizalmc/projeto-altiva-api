@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Gestão do catálogo | Altiva</title>
+    <link rel="icon" href="/images/logo.svg" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script type="module" src="/cadastro.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="brand" href="/"
+          ><img width="42" src="/images/logo.svg" alt="" />Altiva</a
+        ><a href="/#catalogo">Catálogo</a
+        ><a id="admin" hidden href="/cadastro.html">Gerenciar</a
+        ><a class="btn" id="entrar" href="/login">Entrar</a
+        ><button hidden id="sair">Sair</button>
+      </nav>
+    </header>
+    <main>
+      <p role="alert" hidden id="erro"></p>
+      <section hidden id="painel">
+        <div class="bar">
+          <h1>Gerenciar catálogo</h1>
+          <button id="novo">+ Novo equipamento</button>
+        </div>
+        <p role="status"></p>
+        <div id="lista"></div>
+      </section>
+      <dialog>
+        <h2></h2>
+        <form>
+          <label>Nome<input name="nome" required maxlength="150" /></label
+          ><label
+            >Categoria<input name="categoria" required maxlength="100" /></label
+          ><label>Nível<input name="nivel" required maxlength="50" /></label
+          ><label
+            >Diária (R$)<input
+              name="precoDiaria"
+              required
+              type="number"
+              min=".01"
+              step=".01" /></label
+          ><label
+            >Mínimo em dias<input
+              name="periodoMinimo"
+              type="number"
+              required
+              min="1" /></label
+          ><label
+            >Unidades<input
+              name="unidadesDisponiveis"
+              required
+              type="number"
+              min="0" /></label
+          ><label
+            >Retirada a partir de<input
+              name="dataDisponivel"
+              type="date"
+              required /></label
+          ><label
+            >Foto<select name="imagem">
+              <option value="0">Sem foto</option>
+              <option value="1">Barraca azul</option>
+              <option value="2">Barraca cinza</option>
+              <option value="3">Colchão</option>
+              <option value="4">Botas</option>
+              <option value="5">Lanterna</option>
+              <option value="6">Kit de cozinha</option>
+              <option value="7">Garrafa</option>
+              <option value="8">Cadeiras</option>
+            </select></label
+          ><label>Descrição<textarea name="descricao"></textarea></label>
+          <div role="alert"></div>
+          <button type="button" class="link">Cancelar</button
+          ><button>Salvar</button>
+        </form>
+      </dialog>
+    </main>
+    <footer>Altiva &nbsp; / &nbsp; Aluguel de equipamentos de aventura</footer>
+  </body>
+</html>

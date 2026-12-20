@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Minha conta | Altiva</title>
+    <link rel="icon" href="/images/logo.svg" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script type="module" src="/login.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="brand" href="/"
+          ><img width="42" src="/images/logo.svg" alt="" />Altiva</a
+        ><a href="/#catalogo">Catálogo</a
+        ><a id="admin" hidden href="/cadastro.html">Gerenciar</a
+        ><a class="btn" id="entrar" href="/login">Entrar</a
+        ><button hidden id="sair">Sair</button>
+      </nav>
+    </header>
+    <main>
+      <p role="alert" hidden id="erro"></p>
+      <section class="box login">
+        <small>Minha conta</small>
+        <h1>Entrar</h1>
+        <form>
+          <label hidden
+            >Nome<input name="nome" maxlength="100" autocomplete="name"
+          /></label>
+          <label
+            >E-mail<input
+              name="email"
+              type="email"
+              required
+              maxlength="150"
+              autocomplete="email"
+          /></label>
+          <label
+            >Senha<input
+              name="senha"
+              type="password"
+              required
+              autocomplete="current-password" /></label
+          ><button>Entrar</button>
+        </form>
+        <button class="link" id="trocar">Criar uma conta</button>
+      </section>
+    </main>
+    <footer>Altiva &nbsp; / &nbsp; Aluguel de equipamentos de aventura</footer>
+  </body>
+</html>

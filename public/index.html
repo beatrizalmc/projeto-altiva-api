@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Aluguel de equipamentos | Altiva</title>
+    <link rel="icon" href="/images/logo.svg" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script type="module" src="/catalogo.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="brand" href="/"
+          ><img width="42" src="/images/logo.svg" alt="" />Altiva</a
+        ><a href="/#catalogo">Catálogo</a
+        ><a id="admin" hidden href="/cadastro.html">Gerenciar</a
+        ><a class="btn" id="entrar" href="/login">Entrar</a
+        ><button hidden id="sair">Sair</button>
+      </nav>
+    </header>
+    <main>
+      <p role="alert" hidden id="erro"></p>
+      <section class="hero">
+        <small>Aluguel de equipamentos</small>
+        <h1>A aventura<br />começa aqui<span>.</span></h1>
+        <a class="btn" href="#catalogo">Explorar catálogo &nbsp; ↓</a>
+      </section>
+      <section id="catalogo">
+        <div class="bar">
+          <h2>Equipamentos</h2>
+          <input
+            id="busca"
+            type="search"
+            aria-label="Buscar equipamento"
+            placeholder="Buscar equipamento…"
+          /><select id="ordem" aria-label="Ordenar">
+            <option value="0">Destaques</option>
+            <option value="1">Menor diária</option>
+            <option value="-1">Maior diária</option>
+          </select>
+        </div>
+        <div id="filtros"></div>
+        <p role="status" id="total">Carregando catálogo…</p>
+        <div class="grid" id="lista"></div>
+      </section>
+      <template
+        ><a class="card"
+          ><img alt="" />
+          <div>
+            <small></small>
+            <h3></h3>
+            <p></p>
+            <strong></strong> / dia <b aria-hidden="true">↗</b>
+          </div></a
+        ></template
+      >
+    </main>
+    <footer>Altiva &nbsp; / &nbsp; Aluguel de equipamentos de aventura</footer>
+  </body>
+</html>

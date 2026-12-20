@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Detalhes | Altiva</title>
+    <link rel="icon" href="/images/logo.svg" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script type="module" src="/script.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="brand" href="/"
+          ><img width="42" src="/images/logo.svg" alt="" />Altiva</a
+        ><a href="/#catalogo">Catálogo</a
+        ><a id="admin" hidden href="/cadastro.html">Gerenciar</a
+        ><a class="btn" id="entrar" href="/login">Entrar</a
+        ><button hidden id="sair">Sair</button>
+      </nav>
+    </header>
+    <main>
+      <p role="alert" hidden id="erro"></p>
+      <a href="/#catalogo">← Voltar ao catálogo</a>
+      <section hidden id="item" class="box detalhe">
+        <img alt="" />
+        <div>
+          <small></small>
+          <h1></h1>
+          <p id="descricao"></p>
+          <p id="estoque"></p>
+          <h2></h2>
+          <label
+            >Dias de aluguel<input
+              type="number"
+              required
+              step="1"
+              max="2147483647"
+          /></label>
+          <p id="minimo"></p>
+          <strong role="status"></strong>
+          <p>Simulação sem reserva.</p>
+        </div>
+      </section>
+    </main>
+    <footer>Altiva &nbsp; / &nbsp; Aluguel de equipamentos de aventura</footer>
+  </body>
+</html>
